@@ -10,7 +10,7 @@ I am a Full-Stack Engineer and UX/UI Designer specializing in building highly sc
 | Layer | Technologies & Frameworks | Strategic Engineering Focus |
 | :--- | :--- | :--- |
 | **Frontend Production** | Next.js, React, Angular, JavaScript, jQuery | Server-Side Rendering (SSR), responsive layout, optimized state management, component architecture. |
-| **Backend & Systems** | Python, .NET Core, C#, Web API | Scalable RESTful API development, robust business logic, secure data integrations. |
+| **Backend & Systems** | Python, .NET Core, C#, Nest.js, Web API | Scalable RESTful API development, robust business logic, secure data integrations. |
 | **UI/UX Design** | Figma, Wireframing, Rapid Prototyping | End-to-end user journeys, accessible design systems (WCAG), data-dense dashboards. |
 
 ---
