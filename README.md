@@ -31,4 +31,4 @@ I partner with tech leads, product owners, and engineering managers to bring sca
 
 ---
 
-![Faith's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abovefaith&show_icons=true&theme=radical&hide_border=true)
+![Faith's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=abovefaith&show_icons=true&theme=radical&hide_border=true)
